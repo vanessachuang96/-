@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>每日碳足跡估算器</title>
+</head>
+<body>
+  <h2>每日碳足跡簡易估算</h2>
+  <p>請輸入今日交通距離（公里）：</p>
+  <input type="number" id="km" />
+  <button onclick="calc()">計算</button>
+  <p id="result"></p>
+
+  <script>
+    function calc() {
+      const km = document.getElementById("km").value;
+      const carbon = km * 0.21; // 每公里約 0.21 kg CO₂
+      document.getElementById("result").innerText =
+        "今日估計碳排放量：" + carbon.toFixed(2) + " 公斤 CO₂";
+    }
+  </script>
+</body>
+</html>
